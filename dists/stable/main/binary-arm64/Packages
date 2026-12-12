@@ -17,3 +17,24 @@ Description: Dark video player with a self-sorting library, on the VLC engine
  cleans up messy file names, groups folders into shows, movies and collections,
  remembers where you stopped, and exposes VLC's settings.
 
+Package: aurora-plugin
+Architecture: all
+Version: 0.1.0
+Priority: optional
+Section: video
+Maintainer: Valeneo <noreply@valeneo.space>
+Depends: python3, python3-pyqt6, python3-vlc, python3-guessit, vlc, ffmpeg
+Conflicts: aurora-plugin
+Replaces: aurora-player
+Filename: pool/aurora-plugin/aurora-plugin-v0.1.0/aurora-plugin_0.1.0_all.deb
+Size: 31440
+MD5sum: 99f907a64df2cfe25c47731f815deefb
+SHA1: 873a94443e456f58e36ec5c5ae0c8cd21033f46a
+SHA256: 66d41a79d8f33c4422b87920a22dd6e6ca0ffd4d950eacb89897b5db1154aecf
+SHA512: ca80d984a018b9a84652f133e0d8fc66745a92923c9f1649612b8478043c0256903f083957a8fb7a9b8dc49d9ddd506045781c7d529191adb2a52010369e8e19
+Homepage: https://github.com/Valeneo/aurora-plugin
+Description: Dark video player with a self-sorting library, on the VLC engine
+ Aurora is a minimal player and Netflix-style library built on libVLC. It
+ cleans up messy file names, groups folders into shows, movies and collections,
+ remembers where you stopped, and exposes VLC's settings.
+

@@ -1,27 +1,27 @@
 Architectures: amd64 arm64
 Codename: beta
 Components: main
-Date: Sat, 12 Dec 2026 21:22:56 +0000
+Date: Sat, 12 Dec 2026 21:23:12 +0000
 Label: Valeneo
 Origin: Valeneo
 Suite: beta
 MD5Sum:
- 644180070a7d47b1f170638193dc0f06             2807 main/binary-amd64/Packages
- ec978b0ed2be98f06c3556b084fa1b8e             1305 main/binary-amd64/Packages.gz
- 52f9d1a9972e2a7a184d7c7aa171910c             1927 main/binary-arm64/Packages
- ce44e368b4a1cf5a58e928a2e90eda57              865 main/binary-arm64/Packages.gz
+ ca5e95ff91a585082e6f8b3b56ac0486             2807 main/binary-amd64/Packages
+ c460ae267954693580788ccd2b9a5b03             1305 main/binary-amd64/Packages.gz
+ bd5819405ed7c2342248791a88375cce             1927 main/binary-arm64/Packages
+ 89c9665c9683ef736d2fdf432e9fdcdc              861 main/binary-arm64/Packages.gz
 SHA1:
- bfaa52cd35e0d1de61c6ff17ea940e1590a6eee7             2807 main/binary-amd64/Packages
- 64c941dc004683f29604ebeba87cfc3bf8a13f78             1305 main/binary-amd64/Packages.gz
- ba92f689961b87714517d7f3a35189004d41b92b             1927 main/binary-arm64/Packages
- 74da39bc2827394ee2a6175679ba30261a34f3ca              865 main/binary-arm64/Packages.gz
+ 81d071cc61b599a071272349dd2598b7503aec2e             2807 main/binary-amd64/Packages
+ 89af6196d3f04e4d58a0b35a88f9fcdaec508d77             1305 main/binary-amd64/Packages.gz
+ 4ca9bba36170c3aa3dfb68ee35c428057a1f4d7f             1927 main/binary-arm64/Packages
+ 52c43868a950260b83988aa49591206cc9efd9a5              861 main/binary-arm64/Packages.gz
 SHA256:
- 217919d8dc76589373c8f03528880624d8a7618a1f9f17132085c382ce02dd36             2807 main/binary-amd64/Packages
- effb44440e7c39506fb3b278cacad88ba68ccfb25859cdb7b7398ca9f7be16cf             1305 main/binary-amd64/Packages.gz
- 5d7bfa5ace8cd6025e8cb2a9a9e70762cf495d467b280c823c4c2c3fb28c7379             1927 main/binary-arm64/Packages
- ac986f7d6b17e5ff2db952c737bffaef3badbb9f9a38d2885786ec41e739ddb7              865 main/binary-arm64/Packages.gz
+ 9b99e40054be95e087bbe6219a38173531fc75fc0d80ee2d86ba342bad047e61             2807 main/binary-amd64/Packages
+ 8dd4e23e81f250bd3e73eafb862c1da82ed09551793d14f2d2e9f52bd68298e2             1305 main/binary-amd64/Packages.gz
+ 8bdf5fd1b204cb501a982245566074a1e98386a6c99bc68d1dd54fbf64753a83             1927 main/binary-arm64/Packages
+ ae51c033c35c3c5a8c2534405b560aa20a8dada27c347ca315dbf2ff4b3bac7a              861 main/binary-arm64/Packages.gz
 SHA512:
- 47cd7286bbc5dadd16f6986b252d758ca005e61d48965e074c39b3d9e136acce945238cd5eaeb43740786a5f18a435d7ea83943a053f3cb689637d599b0b4c3f             2807 main/binary-amd64/Packages
- ccabc710374e69296b499bac39661952573a1bb71b5bfae65efed567cf938cb2e520b24ed346e34110991589946a85f2b6e718fa59a8cd443b6c7fbba4f1db6d             1305 main/binary-amd64/Packages.gz
- 67ec52a7d3455a012a83ed8d6235583b216784c615c819a84b6829055173a25dc16a7c9d539335fb1bd98f1d42c829beaa4737a71cd07a20a7f689a1a9778e12             1927 main/binary-arm64/Packages
- 4b96ca0578e5742c3d6fb809a98f4f092e5430b4f294c597e6cb497fdbb7a8609ffa8c052104d27e7f95316e03d530a7deba63d6f61ea5965b1dbc568f733199              865 main/binary-arm64/Packages.gz
+ e671d30f22612fc473dacef73c2fe69628c5ad70438354cf6b5aba246a0e31e5224e30490ed4c85a8785eddc61262d4f714a0746736b0c5b23128863b293a2da             2807 main/binary-amd64/Packages
+ 4578bbaa499dff6848b662c19cfa5d7f024e8c3dbeca8e0689982d58afdbdc5dff1106caa6bba8c47e457bb9972c14c750fc3acc0999dba601dfb5c2069d2291             1305 main/binary-amd64/Packages.gz
+ 90890ece4e8e2d193ff160761a7d431f103b28862243d439c6b9a5e5eb7736bc293b6204773f33cb447736ee56cf8deec52cbfc76d93d6a07e2089d65cad7ceb             1927 main/binary-arm64/Packages
+ bf401491bc15b6d237c83ce8383552bb0b258ac6873cf6c1ba1235120c85b8595a2fd004187aaf8d2ae6a5db46e37d7441b366027746194efcccec3ee3676f0b              861 main/binary-arm64/Packages.gz
